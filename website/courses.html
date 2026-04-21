@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Courses - Placement Prep</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="page-courses">
+  <header class="topbar">
+    <div class="brand">CareerStep</div>
+    <div class="main-nav">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="courses.html">Courses</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <div class="auth-links" id="headerAuthLinks">
+      <a href="login.html">Login</a>
+      <a href="signup.html" class="button button-secondary">Sign Up</a>
+    </div>
+  </header>
+
+  <main class="page-content">
+    <section class="hero-section">
+      <div class="hero-copy">
+        <p class="eyebrow">Courses</p>
+        <h1>Browse topics and open the PDF notes instantly</h1>
+        <p class="hero-text">Each course topic includes a PDF resource and a mock test button so you can switch between study material and practice quickly.</p>
+      </div>
+      <div class="feature-card">
+        <h2>Start with the right topic</h2>
+        <ul>
+          <li>Visit a topic page.</li>
+          <li>Open the PDF notes directly.</li>
+          <li>Practice with a mock test.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section-block">
+      <div class="section-header">
+        <h2>Available courses</h2>
+        <input id="courseSearch" type="search" placeholder="Search topics..." />
+      </div>
+      <div class="courses-grid" id="courseCards"></div>
+    </section>
+  </main>
+
+  <footer class="page-footer">
+    <p>Open topic PDFs directly from the website to continue your preparation without delay.</p>
+  </footer>
+
+  <script src="scripts.js" defer></script>
+</body>
+</html>

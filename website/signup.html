@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sign Up - Placement Prep</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="page-signup">
+  <header class="topbar">
+    <div class="brand">Placement Prep</div>
+    <div class="main-nav">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="courses.html">Courses</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <div class="auth-links" id="headerAuthLinks">
+      <a href="login.html">Login</a>
+      <a href="signup.html" class="button button-secondary">Sign Up</a>
+    </div>
+  </header>
+
+  <main class="auth-shell">
+    <div class="auth-card">
+      <h1>Create your account</h1>
+      <p>Sign up to save your progress and explore the topic dashboard.</p>
+      <form id="signupForm">
+        <label for="signupName">Name</label>
+        <input id="signupName" type="text" placeholder="Your name" required />
+
+        <label for="signupEmail">Email</label>
+        <input id="signupEmail" type="email" placeholder="you@example.com" required />
+
+        <label for="signupPassword">Password</label>
+        <input id="signupPassword" type="password" placeholder="Create a password" required minlength="6" />
+
+        <label for="signupConfirm">Confirm Password</label>
+        <input id="signupConfirm" type="password" placeholder="Repeat your password" required minlength="6" />
+
+        <button type="submit" class="button">Sign Up</button>
+      </form>
+      <p class="small-text">Already have an account? <a href="login.html">Login</a>.</p>
+      <div id="authMessage" class="message"></div>
+    </div>
+  </main>
+  <script src="scripts.js" defer></script>
+</body>
+</html>

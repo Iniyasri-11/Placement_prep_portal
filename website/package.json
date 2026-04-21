@@ -1,0 +1,13 @@
+{
+  "name": "placement-prep-portal",
+  "version": "1.0.0",
+  "description": "Placement Prep Portal website with MongoDB backend API",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "mongodb": "^7.1.1"
+  },
+  "license": "MIT"
+}

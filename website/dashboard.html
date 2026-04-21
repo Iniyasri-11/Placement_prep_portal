@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard - Placement Prep</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="page-dashboard">
+  <header class="topbar">
+    <div class="brand">CareerStep</div>
+    <div class="main-nav">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="courses.html">Courses</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <div class="auth-links" id="headerAuthLinks">
+      <button id="logoutButton" class="button button-secondary">Logout</button>
+    </div>
+  </header>
+
+  <main class="dashboard-main">
+    <section class="dashboard-hero">
+      <div>
+        <p class="eyebrow">Your study dashboard</p>
+        <h1 id="welcomeHeading">Hello, Learner</h1>
+        <p>Select a topic, open the PDF, and take the related mock test.</p>
+      </div>
+      <div class="dashboard-summary" id="dashboardSummary"></div>
+    </section>
+
+    <section class="section-block">
+      <div class="section-header">
+        <h2>Completed courses</h2>
+      </div>
+      <div id="completedCourses" class="completed-list-placeholder">
+        <p class="section-copy">No completed courses yet. Open a PDF or finish a mock test to add one.</p>
+      </div>
+    </section>
+
+    <div class="dashboard-actions">
+      <a href="courses.html" class="button">Browse Courses</a>
+      <a href="mocktest.html" class="button button-secondary">Start Mock Test</a>
+    </div>
+
+    <section class="topic-section">
+      <div class="section-header">
+        <h2>Course topics</h2>
+        <input id="topicSearch" type="search" placeholder="Search topics..." />
+      </div>
+      <div class="courses-grid" id="topicCards"></div>
+    </section>
+  </main>
+
+  <footer class="page-footer">
+    <p>Logged-in users can quickly access PDFs and practice tests from the dashboard.</p>
+  </footer>
+
+  <script src="scripts.js" defer></script>
+</body>
+</html>

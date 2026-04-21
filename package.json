@@ -1,0 +1,11 @@
+{
+  "name": "complete-placement-preparation",
+  "version": "1.0.0",
+  "description": "Workspace helper package for the placement prep website",
+  "scripts": {
+    "start": "cd website && npm start"
+  },
+  "dependencies": {
+    "react-router-dom": "^7.14.1"
+  }
+}
